@@ -5,6 +5,10 @@
  * the first entry.
  */
 export const RELEASES = [
+  { v: '1.5.1', date: '2026-12-01', notes: {
+    zh: ['开始统计从手机主屏幕打开这个 App 的次数（用 GoatCounter，不用 Cookie，不记录个人资料），让我们知道哪些 App 最常用。'],
+    en: ['The app now counts how often it is opened from the phone’s home screen (with GoatCounter: no cookies, no personal data), so we can see which apps people use most.'],
+    ms: ['Aplikasi kini mengira berapa kali ia dibuka dari skrin utama telefon (dengan GoatCounter: tanpa kuki, tiada data peribadi), supaya kami tahu aplikasi mana yang paling banyak digunakan.'] } },
   { v: '1.5.0', date: '2026-10-18', notes: {
     zh: ['设置里新增 4 种浅色主题（经典、纸张、薄荷、薰衣草）和 4 种深色主题（午夜、纯黑 OLED、石板、葡萄）。「跟随系统」时，手机为浅色就用你选的浅色主题，为深色就用你选的深色主题'],
     en: ['Settings now offers four light themes (Classic, Paper, Mint, Lavender) and four dark themes (Midnight, OLED Black, Slate, Grape). Match system uses your chosen light theme when your phone is light and your dark theme when it is dark'],
